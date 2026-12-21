@@ -51,3 +51,28 @@ Purble Place is not built into Windows 10 or Windows 11, and Microsoft does not 
 **Can I play on my phone?** Yes, it works in a mobile browser with touch controls.
 
 **Is it the real game?** It is a faithful fan-made browser version with the same three mini games and rules. It is not affiliated with Microsoft.
+
+
+
+
+
+
+## More Purble Place Guides
+
+[Purble Place on Vercel](https://purbleplace.vercel.app/)
+
+[Purble Place guide on GitHub Pages](https://collenmalik987.github.io/purbleplace/)
+
+[Purble Place Play Online on GitHub Pages](https://collenmalik987.github.io/purble-place-play-online/)
+
+[Purble Place on Cloudflare Pages](https://purbleplaceus.pages.dev/)
+
+[Purble Place on Netlify](https://purbleplaceus.netlify.app/)
+
+[Purble Place on Lovable](https://purbleplace.lovable.app/)
+
+[Purble Place on Bitbucket](https://purbleplace.bitbucket.io/)
+
+[Purble Place on InfinityFree](https://purbleplace.infinityfree.io/)
+
+[Purble Place on FoundPlay](https://foundplay.io/games/purble-place)
