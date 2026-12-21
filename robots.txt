@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://purbleplaceus.pages.dev/sitemap.xml
