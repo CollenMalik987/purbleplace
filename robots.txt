@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://collenmalik987.github.io/purbleplace/sitemap.xml
